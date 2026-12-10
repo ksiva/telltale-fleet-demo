@@ -56,6 +56,7 @@
   const assets = raw.map(r => ({ cls: r[0], id: r[1], name: r[2], own: r[3], status: r[4], site: r[5], device: r[6], idleRate: r[7], meter: r[8], xy: at(r[5]) }));
   // moving assets get fixed paths
   const A = (id) => assets.find(a => a.id === id);
+  { const c = A('CR-03'); c.xy = [c.xy[0] - 10, c.xy[1] - 16]; }
   A('TR-17').xy = [962,37]; A('MX-05').xy = [564,393]; A('PU-11').xy = [432,230];
 
   // Roads (SVG polylines in a 1000 x 640 frame)
