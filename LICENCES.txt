@@ -1,0 +1,4 @@
+Basemap (basemap.jpg): map data (c) OpenStreetMap contributors, available under the Open Database Licence (ODbL), https://www.openstreetmap.org/copyright
+Rendered from OpenFreeMap vector tiles (https://openfreemap.org), Positron style (OpenMapTiles), labels removed.
+Sites, roads names, routes, clearances, company, people and figures shown on the map are demo data and fictitious.
+Fonts: Geist and Geist Mono (SIL Open Font License 1.1).
